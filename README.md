@@ -3,7 +3,7 @@
 # Azuma24365 Android Apps
 
 Introduction of Android Apps developed by Azuma24365  
-<small>制作したAndroidアプリのご紹介</small>
+<br /><small>制作したAndroidアプリのご紹介</small>
 
 <a href="https://play.google.com/store/search?q=Azuma24365&c=apps">
   <img src="https://play.google.com/intl/en_us/badges/images/generic/ja_badge_web_generic.png" alt="Get it on Google Play" width="200">
