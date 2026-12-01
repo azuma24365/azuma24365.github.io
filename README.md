@@ -79,7 +79,6 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View SpecifyBrightness on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.specifybrightness)
 
-<!--
 ### 5. OneTapLock
 - **Overview**:  
   A utility app that locks your device and automatically stops media playback when a timer expires.  
@@ -109,7 +108,6 @@ Here is a collection of applications currently available on Google Play. You can
     <small>フレームを選んで撮影するだけの直感的でシンプルな操作性</small>
 - **Store Link**:  
   [View SplitCamera on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.splitcamera)
--->
 
 ---
 
