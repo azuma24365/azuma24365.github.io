@@ -19,7 +19,7 @@ Introduction of Android Apps developed by Azuma24365
 Here is a collection of applications currently available on Google Play. You can check the details and individual store links for each app.  
 <small>Google Playで配信中のアプリケーションをご紹介します。各アプリの詳細や個別ストアリンクをご確認いただけます。</small>
 
-### 1. Toki: Traditional Japanese Time （和の刻：江戸の情緒を楽しむ和時計・置き時計）
+### 1. Toki: Japanese Table Clock
 - **Overview**:  
   A unique digital clock app that recreates Japan's traditional temporal hour system for a modern experience.  
   <small>日本の伝統的な時刻制度（不定時法・十二支・一刻四半）を現代の感覚で味わえるユニークな時計アプリです。</small>
@@ -35,7 +35,7 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View Toki on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.deskclock)
 
-### 2. MarkToShare （マークしてシェア）
+### 2. MarkToShare: Draw on Photo
 - **Overview**:  
   A simple and practical image editing and sharing app that lets you quickly add marks and annotations to your images.  
   <small>画像にマークや注釈を加えて手軽に共有できる、シンプルで実用的な画像加工・共有アプリです。</small>
@@ -51,7 +51,7 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View MarkToShare on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.marktoshare)
 
-### 3. Battery Level View （バッテリー残量確認）
+### 3. Battery Level View: Meter App
 - **Overview**:  
   A minimalist battery status app with zero ads that lets you check your battery level instantly with large numbers and starry night imagery.  
   <small>バッテリー残量を大きな数字と夜空の星図（メシエ天体）のイメージで瞬時に確認できる、完全広告なしのミニマリストなバッテリー確認アプリです。</small>
@@ -65,7 +65,7 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View BatteryLevelView on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.batterylevelview)
 
-### 4. SpecifyBrightness （明るさ設定）
+### 4. Specify Brightness: 1% Dimmer
 - **Overview**:  
   A safety-conscious screen brightness adjustment app that allows you to control screen brightness intuitively by percentage.  
   <small>画面の明るさ値をパーセンテージで直感的にコントロールできる安全性を考慮した画面明るさ調整アプリです。</small>
@@ -79,7 +79,7 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View SpecifyBrightness on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.specifybrightness)
 
-### 5. OneTapLock
+### 5. OneTapLock: Timer & Music Stop
 - **Overview**:  
   A utility app that locks your device and automatically stops media playback when a timer expires.  
   <small>端末のロックやタイマー終了時にメディアの再生を自動停止し、画面をロックするユーティリティアプリです。</small>
@@ -95,7 +95,7 @@ Here is a collection of applications currently available on Google Play. You can
 - **Store Link**:  
   [View OneTapLock on Google Play](https://play.google.com/store/apps/details?id=io.github.azuma24365.onetaplock)
 
-### 6. SplitCamera （SplitCamera）
+### 6. Split Camera: Multi-Shot App
 - **Overview**:  
   A dedicated multi-shot camera app that lets you easily combine multiple angles and scenery into a single photo.  
   <small>複数のアングルや風景を1枚の写真に簡単合成できる、こだわりのマルチショットカメラアプリです。</small>
